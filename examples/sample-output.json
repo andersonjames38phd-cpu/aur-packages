@@ -1,0 +1,162 @@
+[
+  {
+    "name": "wayland-git",
+    "packageBase": "wayland-git",
+    "version": "1.24.91.r8.g25da99a-1",
+    "description": "A computer display server protocol (git version)",
+    "votes": 71,
+    "popularity": 0,
+    "outOfDate": false,
+    "outOfDateSince": null,
+    "maintainer": "dbermond",
+    "orphaned": false,
+    "submitter": null,
+    "firstSubmitted": "2009-09-21",
+    "lastModified": "2026-04-16",
+    "license": [
+      "MIT"
+    ],
+    "keywords": [],
+    "depends": [
+      "default-cursors",
+      "expat",
+      "glibc",
+      "libffi",
+      "libxml2"
+    ],
+    "makeDepends": [
+      "docbook-xsl",
+      "doxygen",
+      "git",
+      "graphviz",
+      "libxslt",
+      "mdbook",
+      "meson",
+      "xmlto"
+    ],
+    "optDepends": [],
+    "provides": [
+      "libwayland-client.so",
+      "libwayland-cursor.so",
+      "libwayland-egl.so",
+      "libwayland-server.so",
+      "wayland=1.24.91.r8.g25da99a"
+    ],
+    "conflicts": [
+      "wayland"
+    ],
+    "upstreamUrl": "https://wayland.freedesktop.org/",
+    "snapshotUrl": "https://aur.archlinux.org/cgit/aur.git/snapshot/wayland-git.tar.gz",
+    "installCommand": "yay -S wayland-git",
+    "url": "https://aur.archlinux.org/packages/wayland-git",
+    "source": "search wayland"
+  },
+  {
+    "name": "wayland-docs-git",
+    "packageBase": "wayland-git",
+    "version": "1.24.91.r8.g25da99a-1",
+    "description": "A computer display server protocol (git version) (documentation)",
+    "votes": 71,
+    "popularity": 0,
+    "outOfDate": false,
+    "outOfDateSince": null,
+    "maintainer": "dbermond",
+    "orphaned": false,
+    "submitter": null,
+    "firstSubmitted": "2009-09-21",
+    "lastModified": "2026-04-16",
+    "license": [
+      "MIT"
+    ],
+    "keywords": [],
+    "depends": [],
+    "makeDepends": [
+      "docbook-xsl",
+      "doxygen",
+      "git",
+      "graphviz",
+      "libxslt",
+      "mdbook",
+      "meson",
+      "xmlto"
+    ],
+    "optDepends": [],
+    "provides": [
+      "wayland-docs=1.24.91.r8.g25da99a"
+    ],
+    "conflicts": [
+      "wayland-docs"
+    ],
+    "upstreamUrl": "https://wayland.freedesktop.org/",
+    "snapshotUrl": "https://aur.archlinux.org/cgit/aur.git/snapshot/wayland-docs-git.tar.gz",
+    "installCommand": "yay -S wayland-docs-git",
+    "url": "https://aur.archlinux.org/packages/wayland-docs-git",
+    "source": "search wayland"
+  },
+  {
+    "name": "espanso-wayland",
+    "packageBase": "espanso",
+    "version": "2.4.1-2",
+    "description": "Cross-platform Text Expander written in Rust (built for Wayland)",
+    "votes": 50,
+    "popularity": 0.4558,
+    "outOfDate": false,
+    "outOfDateSince": null,
+    "maintainer": "carsme",
+    "orphaned": false,
+    "submitter": "Scrumplex",
+    "firstSubmitted": "2019-10-03",
+    "lastModified": "2026-09-30",
+    "license": [
+      "GPL-3.0-only"
+    ],
+    "keywords": [
+      "expand",
+      "expander",
+      "rust",
+      "shortcut",
+      "text",
+      "xorg"
+    ],
+    "depends": [
+      "bzip2",
+      "dbus",
+      "gcc-libs",
+      "glibc",
+      "libxkbcommon",
+      "openssl",
+      "wl-clipboard",
+      "wxwidgets-common",
+      "wxwidgets-gtk3"
+    ],
+    "makeDepends": [
+      "bzip2",
+      "cargo",
+      "dbus",
+      "gcc-libs",
+      "glibc",
+      "libx11",
+      "libxcb",
+      "libxkbcommon",
+      "libxtst",
+      "openssl",
+      "wl-clipboard",
+      "wxwidgets-common",
+      "wxwidgets-gtk3",
+      "xclip",
+      "xdotool"
+    ],
+    "optDepends": [],
+    "provides": [
+      "espanso"
+    ],
+    "conflicts": [
+      "espanso"
+    ],
+    "upstreamUrl": "https://github.com/espanso/espanso",
+    "snapshotUrl": "https://aur.archlinux.org/cgit/aur.git/snapshot/espanso-wayland.tar.gz",
+    "installCommand": "yay -S espanso-wayland",
+    "url": "https://aur.archlinux.org/packages/espanso-wayland",
+    "source": "search wayland"
+  }
+]
